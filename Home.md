@@ -8,3 +8,4 @@ Welcome to the official Wiki for the Andyproject-API. Here you will find all the
 - [API Documentation](./API-Documentation.md)
 - [Contributing](./Contributing.md)
 - [FAQ](./FAQ.md)
+- [Fun/Memes](./fun/memes.md)
