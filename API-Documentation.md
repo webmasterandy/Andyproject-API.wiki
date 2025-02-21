@@ -1,5 +1,4 @@
-# API Documentation
-
 ## Category Quotes
-- [German Quotes](./API-Documentation/quotes_de.md)
-- [English Quotes](./API-Documentation/quotes_en.md)
+- [German Quotes](./German-Quotes)
+- [English Quotes](./English-Quotes)
+- [Russia Quotes](./Russia-Quotes)
